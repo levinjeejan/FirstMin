@@ -1,4 +1,4 @@
-> **Open Innovation**
+> **Open Innovation — Carbon Footprint Tracker App**
 > 
 
 ## Solution Abstraction: Carbon Footprint Tracker App
